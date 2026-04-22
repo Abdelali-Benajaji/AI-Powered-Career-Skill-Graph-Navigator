@@ -127,6 +127,12 @@ Neo4J_Project/
 - Neo4j database (local or cloud instance)
 - Groq API key (free at https://console.groq.com)
 
+### **Docker Neo4j Image**
+
+```bash
+docker run   --name neo4j   -p 7474:7474 -p 7687:7687   -e NEO4J_AUTH=neo4j/password123   neo4j:latest
+```
+
 ### **1. Clone & Navigate**
 
 ```bash
